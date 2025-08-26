@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Division</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="addition.html">Addition</a>
+        <a href="subtraction.html">Subtraction</a>
+        <a href="multiplication.html">Multiplication</a>
+        <a href="division.html" class="active">Division</a>
+    </nav>
+
+    <main class="content">
+        <h2>Division Practice</h2>
+        <form id="divisionForm">
+            <label>Number of Questions:
+        <input type="number" name="count" min="1" max="50" value="5">
+      </label>
+            <label>Digits:
+        <select name="digits">
+          <option value="1">1-digit</option>
+          <option value="2">2-digits</option>
+          <option value="3">3-digits</option>
+        </select>
+      </label>
+            <button type="submit">Generate</button>
+        </form>
+        <div class="questions"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

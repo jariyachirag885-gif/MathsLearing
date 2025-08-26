@@ -1,0 +1,160 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    background: #f5f7fa;
+    color: #333;
+}
+
+
+/* Navigation Bar */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #2c3e50;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px 20px;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar .active {
+    background: #3498db;
+}
+
+
+/* Content Area */
+
+.content {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.content h1,
+.content h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+
+/* Form Styling */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-weight: bold;
+    font-size: 15px;
+    color: #444;
+}
+
+form input,
+form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border 0.3s;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 4px rgba(52, 152, 219, 0.5);
+}
+
+form button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #3498db;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #2980b9;
+}
+
+
+/* Questions Area */
+
+.questions {
+    height: 250px;
+    margin-top: 25px;
+    padding: 15px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    /* overflow: hidden; */
+    overflow-y: scroll;
+    scrollbar-width: 2px;
+}
+
+.questions p {
+    margin: 8px 0;
+    font-size: 18px;
+    padding: 8px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #eee;
+    transition: transform 0.2s;
+}
+
+.questions p:hover {
+    transform: translateX(5px);
+    background: #f0f8ff;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .content {
+        margin: 15px;
+        padding: 15px;
+    }
+    form input,
+    form select,
+    form button {
+        font-size: 14px;
+        padding: 10px;
+    }
+    .questions p {
+        font-size: 16px;
+    }
+}
